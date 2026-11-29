@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "id": 6,
+      "employee_id": 10,
+      "month": 11,
+      "year": 2026,
+      "salary": 1139.0,
+      "status": "pending",
+      "paid_at": null,
+      "created_at": "2026-11-29T23:03:31.384038",
+      "updated_at": "2026-11-29T23:03:31.384064"
+    },
+    {
+      "id": 5,
+      "employee_id": 1,
+      "month": 9,
+      "year": 2026,
+      "salary": 4200.0,
+      "status": "paid",
+      "paid_at": null,
+      "created_at": "2026-11-29T23:03:36.721443",
+      "updated_at": "2026-11-29T23:03:36.721461"
+    },
+    {
+      "id": 4,
+      "employee_id": 1,
+      "month": 8,
+      "year": 2026,
+      "salary": 4200.0,
+      "status": "paid",
+      "paid_at": null,
+      "created_at": "2026-11-29T23:03:36.721443",
+      "updated_at": "2026-11-29T23:03:36.721461"
+    },
+    {
+      "id": 3,
+      "employee_id": 1,
+      "month": 7,
+      "year": 2026,
+      "salary": 4200.0,
+      "status": "paid",
+      "paid_at": null,
+      "created_at": "2026-11-29T23:03:36.721443",
+      "updated_at": "2026-11-29T23:03:36.721461"
+    },
+    {
+      "id": 2,
+      "employee_id": 1,
+      "month": 6,
+      "year": 2026,
+      "salary": 4200.0,
+      "status": "paid",
+      "paid_at": null,
+      "created_at": "2026-11-29T23:03:36.721443",
+      "updated_at": "2026-11-29T23:03:36.721461"
+    },
+    {
+      "id": 1,
+      "employee_id": 1,
+      "month": 5,
+      "year": 2026,
+      "salary": 4200.0,
+      "status": "paid",
+      "paid_at": null,
+      "created_at": "2026-11-29T23:03:36.721443",
+      "updated_at": "2026-11-29T23:03:36.721461"
+    }
+  ],
+  "total": 6,
+  "total_paid": 21000.0
+}

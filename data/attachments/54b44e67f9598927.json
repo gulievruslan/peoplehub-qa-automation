@@ -1,0 +1,12 @@
+[
+  {
+    "id": 2,
+    "employee_id": 7,
+    "start_date": "2026-11-29T23:04:40.624997",
+    "end_date": "2026-12-19T23:04:40.625015",
+    "reason": "leave_request_random_iagpdcivob",
+    "status": "pending",
+    "created_at": "2026-11-29T23:04:12.029250",
+    "updated_at": "2026-11-29T23:04:12.029296"
+  }
+]
