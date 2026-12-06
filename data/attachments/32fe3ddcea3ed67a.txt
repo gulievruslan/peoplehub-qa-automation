@@ -1,3 +1,0 @@
-date: Sun, 29 Nov 2026 23:04:34 GMT
-server: uvicorn
-content-type: application/json

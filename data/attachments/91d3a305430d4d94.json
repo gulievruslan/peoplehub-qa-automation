@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "first_name": "CI",
+    "last_name": "Employee",
+    "email": "employee.profile@example.com",
+    "phone": null,
+    "position": "QA Engineer",
+    "status": "active",
+    "department_id": 1,
+    "department_name": "CI Department",
+    "manager_id": null,
+    "created_at": "2026-12-06T23:09:47.925948",
+    "updated_at": "2026-12-06T23:09:47.925993"
+  },
+  {
+    "id": 3,
+    "first_name": "first_name_random_zumbwibzgk",
+    "last_name": "last_name_by_AT ubwiftjety",
+    "email": "complaint2021@gmail.com",
+    "phone": "+7(434)071-71-50",
+    "position": "Position_by_AT aksbdklpya",
+    "status": "active",
+    "department_id": 7,
+    "department_name": "Department created by AT_mkdvvwcztr",
+    "manager_id": null,
+    "created_at": "2026-12-06T23:09:42.608583",
+    "updated_at": "2026-12-06T23:09:42.608626"
+  },
+  {
+    "id": 2,
+    "first_name": "first_name_by_fixture aauhembavj",
+    "last_name": "last_name_by_fixture fbnetgqniz",
+    "email": "origin1840@yandex.ru",
+    "phone": "+7(454)952-54-75",
+    "position": "Position_by_AT cagmfljluu",
+    "status": "active",
+    "department_id": 6,
+    "department_name": "Department created by AT_wbrcymxarg",
+    "manager_id": null,
+    "created_at": "2026-12-06T23:09:42.608583",
+    "updated_at": "2026-12-06T23:09:42.608626"
+  }
+]

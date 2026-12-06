@@ -1,0 +1,10 @@
+{
+  "id": 3,
+  "employee_id": 7,
+  "start_date": "2026-12-06T23:10:01.070288",
+  "end_date": "2026-12-21T23:10:01.070308",
+  "reason": "leave_request_random_wsmmxvcuor",
+  "status": "pending",
+  "created_at": "2026-12-06T23:09:42.610419",
+  "updated_at": "2026-12-06T23:09:42.610443"
+}
