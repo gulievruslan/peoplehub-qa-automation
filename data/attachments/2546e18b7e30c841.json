@@ -1,0 +1,10 @@
+{
+  "id": 4,
+  "employee_id": 9,
+  "start_date": "2026-12-14T07:00:56.573527",
+  "end_date": "2026-12-17T07:00:56.573560",
+  "reason": "Reason created by AT",
+  "status": "pending",
+  "created_at": "2026-12-14T07:00:35.590192",
+  "updated_at": "2026-12-14T07:00:35.590228"
+}

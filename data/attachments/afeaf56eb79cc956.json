@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "first_name": "CI",
+    "last_name": "Employee",
+    "email": "employee.profile@example.com",
+    "phone": null,
+    "position": "QA Engineer",
+    "status": "active",
+    "department_id": 1,
+    "department_name": "CI Department",
+    "manager_id": null,
+    "created_at": "2026-12-14T07:00:40.835188",
+    "updated_at": "2026-12-14T07:00:40.835251"
+  },
+  {
+    "id": 3,
+    "first_name": "first_name_random_zqkkymtqbp",
+    "last_name": "last_name_by_AT nckuephxul",
+    "email": "championship1950@yandex.ru",
+    "phone": "+7(763)772-51-50",
+    "position": "Position_by_AT jdqdxawalm",
+    "status": "active",
+    "department_id": 7,
+    "department_name": "Department created by AT_stucqixiie",
+    "manager_id": null,
+    "created_at": "2026-12-14T07:00:35.587579",
+    "updated_at": "2026-12-14T07:00:35.587646"
+  },
+  {
+    "id": 2,
+    "first_name": "first_name_by_fixture pxcptobqjp",
+    "last_name": "last_name_by_fixture eeuocgatxp",
+    "email": "hurricane2047@gmail.com",
+    "phone": "+7(091)964-03-96",
+    "position": "Position_by_AT oddsnfawda",
+    "status": "active",
+    "department_id": 6,
+    "department_name": "Department created by AT_sweljsegcl",
+    "manager_id": null,
+    "created_at": "2026-12-14T07:00:35.587579",
+    "updated_at": "2026-12-14T07:00:35.587646"
+  },
+  {
+    "id": 4,
+    "first_name": "first_name_by_fixture xbumsnnzqn",
+    "last_name": "last_name_by_fixture fnyluminrj",
+    "email": "atlantic1956@mail.ru",
+    "phone": "+7(150)092-45-03",
+    "position": "Position_by_AT dyrfqkjtmn",
+    "status": "active",
+    "department_id": 8,
+    "department_name": "Department created by AT_edcjwxuysk",
+    "manager_id": null,
+    "created_at": "2026-12-14T07:00:35.587579",
+    "updated_at": "2026-12-14T07:00:35.587646"
+  }
+]
