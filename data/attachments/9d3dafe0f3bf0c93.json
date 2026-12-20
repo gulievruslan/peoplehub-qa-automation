@@ -1,0 +1,22 @@
+[
+  {
+    "id": 3,
+    "employee_id": 7,
+    "start_date": "2026-12-20T20:32:16.615529",
+    "end_date": "2026-12-31T20:32:16.615561",
+    "reason": "Reason created by AT",
+    "status": "pending",
+    "created_at": "2026-12-20T20:31:57.618799",
+    "updated_at": "2026-12-20T20:31:57.618827"
+  },
+  {
+    "id": 4,
+    "employee_id": 8,
+    "start_date": "2026-12-20T20:32:16.862313",
+    "end_date": "2026-12-23T20:32:16.862351",
+    "reason": "Reason created by AT",
+    "status": "pending",
+    "created_at": "2026-12-20T20:31:57.618799",
+    "updated_at": "2026-12-20T20:31:57.618827"
+  }
+]

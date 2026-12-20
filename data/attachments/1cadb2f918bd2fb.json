@@ -1,0 +1,11 @@
+{
+  "id": 6,
+  "employee_id": 10,
+  "month": 12,
+  "year": 2026,
+  "salary": 3944.0,
+  "status": "pending",
+  "paid_at": null,
+  "created_at": "2026-12-20T20:31:57.623308",
+  "updated_at": "2026-12-20T20:31:57.623337"
+}
